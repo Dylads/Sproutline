@@ -3,23 +3,37 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sproutline: visual novel engine for Unity</title>
-  <meta name="description" content="Sproutline is a visual novel engine for Unity, made for people who don't code.">
-  <link rel="icon" href="images/logo.png">
+  <title>Sproutline: Visual Novel Engine for Unity</title>
+  <meta name="description" content="Don't let code stand in the way of your visual novel. A plug-and-play, node-based VN engine for Unity with polished menus, saves and one-click builds.">
+  <link rel="icon" href="images/favicon.png">
   <link rel="stylesheet" href="style.css">
+  <script>
+    // Picks light or dark before the page draws, so there's no flash.
+    (function ()
+    {
+      var saved = localStorage.getItem("sproutline-theme");
+      var dark = saved ? saved === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+    })();
+  </script>
 </head>
 <body>
 
   <header class="top">
     <div class="wrap top-row">
       <a class="brand" href="#">
-        <img src="images/logo.png" alt="" width="40" height="40">
+        <img src="images/leaf.png" alt="" width="36" height="36">
         <span>Sproutline</span>
       </a>
       <nav>
+        <a href="#why">Why Sproutline</a>
         <a href="#features">Features</a>
         <a href="#screens">Screens</a>
         <a href="#contact">Contact</a>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch between light and dark mode">
+          <span class="icon-moon" aria-hidden="true">☾</span>
+          <span class="icon-sun" aria-hidden="true">☀</span>
+        </button>
       </nav>
     </div>
   </header>
@@ -27,37 +41,99 @@
   <main>
 
     <section class="hero">
-      <div class="wrap">
-        <img class="hero-logo" src="images/logo.png" alt="Sproutline leaf logo" width="160" height="160">
-        <h1>Make your visual novel in Unity. No coding needed.</h1>
-        <p class="lead">Sproutline is a visual novel engine for Unity. You build your story by connecting nodes, and it handles the menus, saves, settings, gallery and controls for you.</p>
-        <div class="buttons">
-          <!-- TODO: swap these links for the real Asset Store and itch.io pages once they exist -->
-          <a class="button primary" href="#contact">Coming soon to the Unity Asset Store</a>
-          <a class="button" href="#screens">See the screens</a>
+      <div class="wrap hero-row">
+        <div class="hero-text">
+          <p class="eyebrow">Visual Novel Engine for Unity</p>
+          <h1>Don't let code stand in the way of creating your own visual novel.</h1>
+          <p class="lead">Sproutline is a complete, plug-and-play visual novel engine. Your story is a visual flowchart: drop in a node for a line of dialogue, a background, a character or a choice, connect them up, and press Play. No scripts to write, no command lines to memorise, and no backend to build before you can tell your story.</p>
+          <div class="buttons">
+            <!-- TODO: swap these links for the real Asset Store and itch.io pages once they exist -->
+            <a class="button primary" href="#contact">Coming soon to the Unity Asset Store</a>
+            <a class="button" href="#screens">See the screens</a>
+          </div>
+        </div>
+        <img class="hero-leaf" src="images/leaf.png" alt="The Sproutline leaf" width="320" height="320">
+      </div>
+    </section>
+
+    <section id="why" class="wrap">
+      <h2>Made for storytellers, not just programmers</h2>
+      <p class="section-lead">Everything around the story is already done for you: the main menu, settings, save and load, gallery, credits, controller and touch support, and translations. All of it is finished and polished, and all of it can be customised.</p>
+      <div class="cards three">
+        <div class="card">
+          <h3>Non-coders</h3>
+          <p>A visual, beginner-friendly way to make a real, finished game, with a friendly illustrated guide that explains every feature in plain language.</p>
+        </div>
+        <div class="card">
+          <h3>Coders</h3>
+          <p>Skip weeks of plumbing (save systems, menus, input, localisation, asset loading) and get straight to the parts that make your game unique. It's all standard Unity, so you can extend anything.</p>
+        </div>
+        <div class="card">
+          <h3>Solo devs and small teams</h3>
+          <p>Ship a complete VN without a dedicated programmer, UI designer or build engineer.</p>
         </div>
       </div>
     </section>
 
+    <section class="wrap pitch">
+      <div class="pitch-item">
+        <h3>Plug and play</h3>
+        <p>Import the package, choose <b>Tools &gt; Sproutline &gt; Start My Game</b>, and you have your own copy of a complete, working game in under a minute, with every scene and menu plus a short tutorial story. Updates never touch your copy, so you can change anything without fear.</p>
+      </div>
+      <div class="pitch-item">
+        <h3>Build your story visually</h3>
+        <p>Every part of your story is a node in a visual graph, so you can see exactly where each path leads. Branching stops being a tangle of labels and jump commands and becomes something you can follow at a glance.</p>
+        <ul>
+          <li>38 story nodes: dialogue, choices, characters, backgrounds, CGs, music, effects, variables, branches, endings and more.</li>
+          <li><b>Play From Here:</b> right-click any node and test the story from that exact point.</li>
+          <li><b>Experiment freely:</b> add a route, try a different ending, rearrange a scene. Just reconnect the nodes.</li>
+          <li>The <b>Story Checker</b> finds dead ends and mistakes before your players do.</li>
+          <li><b>Import Script</b> brings in stories from Word, Google Docs, Fountain, Final Draft or plain text.</li>
+        </ul>
+      </div>
+      <div class="pitch-item">
+        <h3>Customise it all in the Unity editor</h3>
+        <p>Some VN engines make you hand-edit script files and GUI code just to move a button or change a colour. In Sproutline the whole interface is ordinary Unity scenes and prefabs, so you customise it visually.</p>
+        <ul>
+          <li><b>One Theme file</b> sets the whole game's fonts, colours, buttons and sounds.</li>
+          <li><b>Text Styles</b> give you narration boxes, inner thoughts and other looks, switchable mid-scene.</li>
+          <li><b>Shared prefabs:</b> restyle one button and every matching button follows.</li>
+        </ul>
+      </div>
+      <div class="pitch-item">
+        <h3>Lightweight, even on phones and the web</h3>
+        <p>Built to run smoothly on modest hardware, from Android phones to web browsers.</p>
+        <ul>
+          <li>Art and sound load only when the story needs them, so memory stays low however long your story grows.</li>
+          <li>Upcoming scenes load quietly in the background while the player reads, so there's no waiting.</li>
+          <li>Touch controls, notch-safe layouts and autosave when the app goes into the background.</li>
+        </ul>
+      </div>
+      <div class="pitch-item">
+        <h3>Build for every platform in a few clicks</h3>
+        <p>Windows, Mac, Linux, Android and WebGL. Pick a platform, press Build, and you're done. One-click recommended settings for Android and the web (itch.io-ready) take care of the technical setup.</p>
+      </div>
+      <div class="pitch-item">
+        <h3>Spend your time on the story you love</h3>
+        <p>Every hour you don't spend wiring up a save system, debugging menus or fighting an unfamiliar scripting language is an hour spent on your characters and your world.</p>
+      </div>
+    </section>
+
     <section id="features" class="wrap">
-      <h2>What's included</h2>
+      <h2>Key features</h2>
       <div class="cards">
-        <div class="card">
-          <h3>Story graphs</h3>
-          <p>Lines, choices, conditions and timed choices as nodes you connect, with clear warnings when something's missing.</p>
-        </div>
-        <div class="card">
-          <h3>Ready-made screens</h3>
-          <p>Main menu, save and load, settings, gallery, history log and rolling credits, all styled and working out of the box.</p>
-        </div>
-        <div class="card">
-          <h3>Keyboard, controller and touch</h3>
-          <p>The whole game is playable without a mouse, on PC, Mac, Linux, Steam Deck, Android and the web.</p>
-        </div>
-        <div class="card">
-          <h3>Translations</h3>
-          <p>The menus come in 15 languages, and translating your own story works the same way.</p>
-        </div>
+        <div class="card"><h3>Visual story editor</h3><p>38 nodes, Play From Here testing, Story Checker, and Find in Story with word counts and reading time.</p></div>
+        <div class="card"><h3>Plug-and-play starter game</h3><p>Main menu, settings, save/load, gallery, credits and an in-game settings overlay, all ready to go.</p></div>
+        <div class="card"><h3>Branching made easy</h3><p>Choices with conditions and time limits, variables, branches, random paths, multiple endings, and routes that unlock across playthroughs.</p></div>
+        <div class="card"><h3>Characters</h3><p>Expressions, outfits, animated expressions (blinking and the like), movement, and automatic dimming of whoever isn't speaking.</p></div>
+        <div class="card"><h3>Visuals and audio</h3><p>Backgrounds, CGs, transitions, screen effects, weather, video, music, ambience, sound effects and voice lines.</p></div>
+        <div class="card"><h3>Player features</h3><p>Save slots with screenshots, autosave, quick save, rewind, skip, autoplay, history log, gallery with scene replays, and up to five player profiles.</p></div>
+        <div class="card"><h3>Accessibility</h3><p>Adjustable text size and speed, Reduce Motion, and full keyboard, controller and touch support.</p></div>
+        <div class="card"><h3>15 languages</h3><p>Menus translated out of the box, with story-text export and import for translators.</p></div>
+        <div class="card"><h3>Easy customisation</h3><p>One Theme file, Text Styles and shared prefabs, all edited visually in Unity.</p></div>
+        <div class="card"><h3>Multi-platform</h3><p>Windows, Mac, Linux, Android and WebGL, plus optional Steam achievements, rich presence and Steam Cloud.</p></div>
+        <div class="card"><h3>Safe updates</h3><p>Your game lives in its own folder, so engine updates never overwrite your work.</p></div>
+        <div class="card"><h3>Included</h3><p>A three-scene tutorial story that uses every node, three original music tracks, menu backgrounds and a complete illustrated user guide.</p></div>
       </div>
     </section>
 
@@ -84,6 +160,20 @@
       </div>
     </section>
 
+    <section class="wrap">
+      <h2>Technical details</h2>
+      <div class="card tech">
+        <ul>
+          <li><b>Unity version:</b> 2022.3 LTS (tested on 2022.3.62f3).</li>
+          <li><b>Render pipeline:</b> Built-in. Sproutline is UI-based and doesn't rely on URP or HDRP features.</li>
+          <li><b>Dependencies:</b> TextMesh Pro, Addressables and the Input System, installed automatically on import.</li>
+          <li><b>Platforms:</b> Windows, macOS, Linux, Android, WebGL.</li>
+          <li><b>Coding required:</b> none. Full C# source is included for anyone who wants to extend it.</li>
+          <li><b>Documentation:</b> a complete offline User Guide covering every node, setting and feature, with a step-by-step tutorial.</li>
+        </ul>
+      </div>
+    </section>
+
     <section id="contact" class="wrap contact">
       <h2>Contact</h2>
       <p>Questions, bug reports or just want to say hello? Get in touch.</p>
@@ -98,6 +188,17 @@
       <p>&copy; 2026 Sproutline. Unity is a trademark of Unity Technologies; Sproutline isn't made by or affiliated with Unity.</p>
     </div>
   </footer>
+
+  <script>
+    // Flips between light and dark, and remembers the choice for next time.
+    document.getElementById("theme-toggle").addEventListener("click", function ()
+    {
+      var root = document.documentElement;
+      var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      localStorage.setItem("sproutline-theme", next);
+    });
+  </script>
 
 </body>
 </html>
