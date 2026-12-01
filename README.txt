@@ -2,7 +2,7 @@ SPROUTLINE WEBSITE
 ==================
 
 A one-page site for the Asset Store publisher profile (work samples and contact details).
-Live at: https://dylads.github.io/sproutline/
+Live at: https://dylads.github.io/Sproutline/
 
 
 BEFORE IT GOES LIVE
