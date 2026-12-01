@@ -7,15 +7,6 @@
   <meta name="description" content="Don't let code stand in the way of your visual novel. A plug-and-play, node-based VN engine for Unity with polished menus, saves and one-click builds.">
   <link rel="icon" href="images/favicon.png">
   <link rel="stylesheet" href="style.css">
-  <script>
-    // Picks light or dark before the page draws, so there's no flash.
-    (function ()
-    {
-      var saved = localStorage.getItem("sproutline-theme");
-      var dark = saved ? saved === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
-      document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
-    })();
-  </script>
 </head>
 <body>
 
@@ -30,10 +21,6 @@
         <a href="#features">Features</a>
         <a href="#screens">Screens</a>
         <a href="#contact">Contact</a>
-        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch between light and dark mode">
-          <span class="icon-moon" aria-hidden="true">☾</span>
-          <span class="icon-sun" aria-hidden="true">☀</span>
-        </button>
       </nav>
     </div>
   </header>
@@ -52,7 +39,6 @@
             <a class="button" href="#screens">See the screens</a>
           </div>
         </div>
-        <img class="hero-leaf" src="images/leaf.png" alt="The Sproutline leaf" width="320" height="320">
       </div>
     </section>
 
@@ -188,17 +174,6 @@
       <p>&copy; 2026 Sproutline. Unity is a trademark of Unity Technologies; Sproutline isn't made by or affiliated with Unity.</p>
     </div>
   </footer>
-
-  <script>
-    // Flips between light and dark, and remembers the choice for next time.
-    document.getElementById("theme-toggle").addEventListener("click", function ()
-    {
-      var root = document.documentElement;
-      var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
-      root.setAttribute("data-theme", next);
-      localStorage.setItem("sproutline-theme", next);
-    });
-  </script>
 
 </body>
 </html>
