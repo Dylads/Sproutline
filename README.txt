@@ -7,12 +7,13 @@ Live at: https://dylads.github.io/Sproutline/
 
 BEFORE IT GOES LIVE
 -------------------
-Open index.html in Notepad and search for TODO. There are three:
+Open index.html in Notepad and search for TODO. There are two:
 
-1. Contact email: replace both "your-email@example.com" with your support email.
-2. Store button: once the Asset Store or itch.io page exists, change href="#contact"
+1. Store button: once the Asset Store or itch.io page exists, change href="#contact"
    on the "Coming soon" button to that page's link.
-3. Trailer / demo: add these to the Screens section later.
+2. Trailer / demo: add these to the Screens section later.
+
+The contact email (SproutlineEngine@protonmail.com) is already in.
 
 
 PUTTING IT ONLINE WITH GITHUB PAGES (FREE)
