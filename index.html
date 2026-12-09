@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sproutline: Visual Novel Engine for Unity</title>
+  <meta name="description" content="Sproutline is a visual novel engine for storytellers. Make a complete visual novel in Unity without writing code.">
+  <link rel="icon" href="images/favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="top">
+    <div class="wrap top-row">
+      <a class="brand" href="#">
+        <img src="images/leaf.png" alt="" width="36" height="36">
+        <span>Sproutline</span>
+      </a>
+      <nav>
+        <a href="#who">Who it's for</a>
+        <a href="#shine">Features</a>
+        <a href="#screens">In action</a>
+        <a href="#tech">Details</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="wrap hero-row">
+        <div class="hero-text">
+          <p class="eyebrow">Visual Novel Engine for Unity</p>
+          <h1>Don't let code stand in the way of creating your own visual novel.</h1>
+          <p class="lead">Sproutline is a visual novel engine for people who want to tell a story. You build it as a flowchart in the Unity editor: add a line of dialogue, a background, a character or a choice, connect them, and press Play. You start from a finished game and change it into yours.</p>
+          <div class="buttons">
+            <a class="button primary" href="#contact">Coming soon to the Unity Asset Store</a>
+            <a class="button" href="#screens">See it in action</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="who" class="wrap">
+      <h2>Made for storytellers</h2>
+      <p class="section-lead">Whether or not you code, the idea is the same: spend your time on the story, not on the plumbing around it.</p>
+      <div class="cards three">
+        <div class="card">
+          <h3>Non-coders</h3>
+          <p>You won't need to write code, use a script editor or open a command line, from installing Sproutline to shipping your game. Write your scenes, add your art and music, and press Play.</p>
+        </div>
+        <div class="card">
+          <h3>Coders</h3>
+          <p>Saves, menus, settings, input, localization and asset loading already work. Start a new game in one click, or add Sproutline to a project you already have. The full C# source is included if you want to change how anything works.</p>
+        </div>
+        <div class="card">
+          <h3>Teams</h3>
+          <p>Writers can build and test their own scenes, and artists can drop their work straight in, without waiting on a programmer to hook it up.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="shine" class="wrap">
+      <h2>Features</h2>
+      <div class="pitch">
+      <div class="pitch-item">
+        <h3>The starting point</h3>
+        <ul>
+          <li><b>A finished game to start from:</b> main menu, save and load, gallery, settings, credits and in-game menus all work from the first Play.</li>
+          <li><b>Start My Game:</b> copies it into a folder of your own in under a minute, along with a short tutorial story that uses every node.</li>
+          <li><b>One Theme file:</b> sets the fonts, colors, buttons and sounds for every screen.</li>
+          <li><b>A guide for non-coders:</b> the User Guide is written for people who have never coded, and goes from installing Unity to building your own scenes.</li>
+          <li><b>Safe updates:</b> your game lives in its own folder, so engine updates don't overwrite your work.</li>
+        </ul>
+      </div>
+      <div class="pitch-item">
+        <h3>Writing and testing</h3>
+        <ul>
+          <li><b>Import Script:</b> turns a script written in Word, Google Docs, Fountain, Final Draft or plain text into a story graph.</li>
+          <li><b>Play From Here:</b> right-click any node to test from that line, with the background, characters, music and variables set up as they would be.</li>
+          <li><b>Story Checker:</b> lists dead ends and empty fields, and each warning says which field needs fixing.</li>
+          <li><b>Long-line hints:</b> a Dialogue node tells you when its line won't fit the text box at the largest text size.</li>
+          <li><b>Color-coded nodes:</b> story, characters, visuals, audio and logic each have their own color, which helps a lot once a graph gets big.</li>
+          <li><b>Translated editor:</b> the node editor itself comes in all 15 languages.</li>
+        </ul>
+      </div>
+      <div class="pitch-item">
+        <h3>For your players</h3>
+        <ul>
+          <li><b>Reading-paced autoplay:</b> each line waits about as long as it takes to read, so short lines don't fly past and long ones don't drag.</li>
+          <li><b>No loading screens:</b> upcoming scenes load in the background while the player reads, and memory use stays flat on long stories.</li>
+          <li><b>Reliable saves:</b> saves go back to the exact line, keep a backup, recover from damage, and keep working after you update your game.</li>
+          <li><b>Small things handled:</b> the story pauses while a menu is open, clicking back into the window doesn't skip a line, and phones autosave when the app is put away.</li>
+          <li><b>Everything players expect:</b> save slots with screenshots, autosave, quick save, rewind, skip, a history log with voice replay, a gallery with scene replays, and player profiles.</li>
+        </ul>
+      </div>
+      <div class="pitch-item">
+        <h3>Screens and controls</h3>
+        <ul>
+          <li><b>Any screen shape:</b> fits Macs, the Steam Deck, tablets, phones and ultrawide monitors. Choose Fill, Black Bars or Blurred Bars, separately for the game, CGs and videos.</li>
+          <li><b>Phone-ready:</b> the UI stays clear of notches, text starts a bit bigger, and small buttons get larger touch areas.</li>
+          <li><b>Any controls:</b> plays with only a keyboard, only a mouse, a controller (Steam Deck included) or touch, with tap, hold and swipe gestures.</li>
+          <li><b>Comfortable reading:</b> players can change text size and speed, turn on a read-text marker, and switch on Reduce Motion.</li>
+        </ul>
+      </div>
+      <div class="pitch-item">
+        <h3>Story features</h3>
+        <ul>
+          <li><b>Branching:</b> choices with conditions or a time limit, variables, random branches, multiple endings, and jumps between story graphs, even into the middle of one.</li>
+          <li><b>Characters:</b> outfits and expressions, blinking and other animated expressions, and automatic dimming of whoever isn't talking.</li>
+          <li><b>Voice acting:</b> voice any line you like. Only one voice plays at a time, and players can replay lines from the history log.</li>
+          <li><b>15 languages:</b> the menus are translated, and your story text exports to a spreadsheet for translators.</li>
+          <li><b>Every platform:</b> builds for Windows, Mac, Linux, Android and the web (itch.io included), with optional Steam achievements and Steam Cloud.</li>
+        </ul>
+      </div>
+      </div>
+    </section>
+
+    <section id="screens" class="wrap">
+      <h2>Features in action</h2>
+      <p class="section-lead">These are all from the tutorial story that comes with Sproutline, in the editor and in the game.</p>
+      <div class="shots">
+        <figure class="wide">
+          <img src="images/editor.jpg" alt="A row of connected nodes in the editor: Play Sound Effect, Dialogue, Trigger Event, Change Background and Change Expression, with a comment below" loading="lazy" width="1256" height="500">
+          <figcaption><b>The node editor.</b> Each box is one step of the story: a sound, a line of dialogue, a background change. Connect them in order and press Play.</figcaption>
+        </figure>
+        <figure>
+          <img src="images/editor-branching.jpg" alt="Two Branch nodes in the editor, each sending the story to different dialogue" loading="lazy" width="1156" height="650">
+          <figcaption><b>Branching.</b> A Branch node checks what the player has done, like how many cups they sold, and picks the path to follow.</figcaption>
+        </figure>
+        <figure>
+          <img src="images/editor-japanese.jpg" alt="The same nodes with the editor switched to Japanese" loading="lazy" width="1156" height="650">
+          <figcaption><b>Translated editor.</b> The node editor itself comes in all 15 languages. Here it's in Japanese.</figcaption>
+        </figure>
+        <figure>
+          <img src="images/cafe.jpg" alt="Mio and Shizuku behind the counter of their cafe" loading="lazy" width="1280" height="720">
+          <figcaption><b>Characters.</b> Each outfit and expression is just a picture, and whoever isn't talking dims automatically.</figcaption>
+        </figure>
+        <figure>
+          <img src="images/rainy-night.jpg" alt="Mio and Shizuku outside the cafe on a rainy night" loading="lazy" width="1280" height="720">
+          <figcaption><b>Weather.</b> One node adds rain, snow, cherry blossom petals, autumn leaves or fireflies.</figcaption>
+        </figure>
+        <figure>
+          <img src="images/timed-choice.jpg" alt="A choice with a green bar counting down above it" loading="lazy" width="1280" height="720">
+          <figcaption><b>Choices with a timer.</b> The green bar counts down, and if nobody picks in time, the story goes somewhere else.</figcaption>
+        </figure>
+        <figure>
+          <img src="images/text-input.jpg" alt="A box asking the player to name the new coffee blend" loading="lazy" width="1280" height="720">
+          <figcaption><b>Text input.</b> Ask the player for a name (or anything else) and use it in later lines.</figcaption>
+        </figure>
+        <figure>
+          <img src="images/history.jpg" alt="The history log open over the story" loading="lazy" width="1280" height="720">
+          <figcaption><b>History log.</b> Scroll back through everything that was said, and replay any voiced line.</figcaption>
+        </figure>
+        <figure>
+          <img src="images/save-slots.jpg" alt="Save slots, the autosave showing a picture of the story" loading="lazy" width="1280" height="720">
+          <figcaption><b>Saves.</b> Each slot keeps the exact line, a screenshot, the date and the play time. There's autosave and quick save as well.</figcaption>
+        </figure>
+        <figure>
+          <img src="images/gallery.jpg" alt="The gallery with four unlocked cards" loading="lazy" width="1280" height="720">
+          <figcaption><b>Gallery.</b> Scene replays and CGs that unlock as players reach them, with favorites and filters.</figcaption>
+        </figure>
+        <figure>
+          <img src="images/settings.jpg" alt="The settings screen with a live preview of the text box" loading="lazy" width="1280" height="720">
+          <figcaption><b>Settings.</b> Text size, speed and text box opacity update a live preview as the sliders move.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="tech" class="wrap">
+      <h2>Technical details</h2>
+      <div class="card tech">
+        <ul>
+          <li><b>Unity versions:</b> 2022.3 LTS (tested on 2022.3.62f3). A Unity 6 edition is coming soon.</li>
+          <li><b>Render pipeline:</b> Built-in. Sproutline is UI-based and doesn't rely on URP or HDRP features.</li>
+          <li><b>Dependencies:</b> TextMesh Pro, Addressables and the Input System, installed for you on import. Sproutline asks once before it changes anything in your project.</li>
+          <li><b>Input:</b> Unity's Input System, set up in that same step. If your project already has scripts using Unity's old input, Sproutline asks first and can keep both working. Keyboard, mouse, touch and gamepads (Xbox, PlayStation, Switch Pro, Steam Deck).</li>
+          <li><b>Asset loading:</b> Addressables, set up in that same step and built automatically. Only the media your story uses goes into the build. In a 3,000-line stress test, memory stayed flat from start to finish.</li>
+          <li><b>Platforms:</b> Windows, macOS, Linux, Android and WebGL. Optional Steam integration through Steamworks.NET.</li>
+          <li><b>Languages:</b> English, Japanese, Chinese (Simplified and Traditional), Korean, Russian, Spanish, French, German, Portuguese (Brazil), Polish, Italian, Turkish, Indonesian and Dutch, for both the game's menus and the node editor.</li>
+          <li><b>Coding required:</b> None. Full C# source is included for anyone who wants to extend it.</li>
+          <li><b>Documentation:</b> An offline User Guide covering every node, setting and feature, with a step-by-step tutorial.</li>
+          <li><b>Included:</b> A three-scene tutorial story that uses every node, two characters, five music tracks plus ambience and sound effects, and menu backgrounds.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="wrap contact">
+      <h2>Contact</h2>
+      <p>Questions, bug reports or feedback are all welcome.</p>
+      <a class="button primary" href="mailto:SproutlineEngine@protonmail.com">SproutlineEngine@protonmail.com</a>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>&copy; 2026 Sproutline. Unity is a trademark of Unity Technologies; Sproutline isn't made by or affiliated with Unity.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
